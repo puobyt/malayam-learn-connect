@@ -8,35 +8,49 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    /* Kerala-inspired color palette */
+    --background: 44 24% 97%;
+    --foreground: 156 20% 15%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 44 24% 98%;
+    --card-foreground: 156 20% 15%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 44 24% 98%;
+    --popover-foreground: 156 20% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Kerala deep green as primary */
+    --primary: 152 68% 22%;
+    --primary-foreground: 44 86% 95%;
+    --primary-glow: 152 68% 35%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Warm golden secondary */
+    --secondary: 43 92% 85%;
+    --secondary-foreground: 152 68% 22%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Soft muted tones */
+    --muted: 44 24% 93%;
+    --muted-foreground: 156 12% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Kerala gold accent */
+    --accent: 43 89% 70%;
+    --accent-foreground: 152 68% 22%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 44 86% 95%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 44 24% 88%;
+    --input: 44 24% 91%;
+    --ring: 152 68% 35%;
 
-    --radius: 0.5rem;
+    /* Design system tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(152 68% 22%) 0%, hsl(43 89% 70%) 100%);
+    --gradient-sunset: linear-gradient(180deg, hsl(43 89% 85%) 0%, hsl(43 89% 70%) 100%);
+    --shadow-soft: 0 4px 20px -4px hsl(var(--primary) / 0.1);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.15);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.75rem;
 
     --sidebar-background: 0 0% 98%;
 
